@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember &amp; Bun — Smashed to order</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<nav id="nav">
+  <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  <a class="mark" href="/" aria-label="Ember and Bun">EMBER <span style="position:relative">&amp;<svg class="fl" style="left:.02em" viewBox="0 0 12 16"><path fill="currentColor" d="M6 0c1 3 5 5 5 9.5A5 5 0 0 1 1 9.5C1 7 3 6 3 3.5 4.5 5 4.8 6 5 7 6 5 6.5 3 6 0z"/></svg></span> BUN</a>
+  <a class="logo" href="/" aria-label="Ember and Bun">EMB<span style="position:relative">E<svg class="fl" style="left:.12em" viewBox="0 0 12 16"><path fill="currentColor" d="M6 0c1 3 5 5 5 9.5A5 5 0 0 1 1 9.5C1 7 3 6 3 3.5 4.5 5 4.8 6 5 7 6 5 6.5 3 6 0z"/></svg></span>R <span style="position:relative">&amp;<svg class="fl" style="left:.05em" viewBox="0 0 12 16"><path fill="currentColor" d="M6 0c1 3 5 5 5 9.5A5 5 0 0 1 1 9.5C1 7 3 6 3 3.5 4.5 5 4.8 6 5 7 6 5 6.5 3 6 0z"/></svg></span> BUN</a>
+  <div class="links sans"><a href="/">BURGERS</a><a href="/">SIDES</a><a href="/">DRINKS</a></div>
+  <a class="pill navcta" href="/">ORDER NOW</a>
+  <svg class="search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="7"/><path d="M16 16l6 6"/></svg>
+</nav>
+
+<section id="story">
+  <div id="stage">
+    <img id="plate" alt="" crossorigin="anonymous">
+    <canvas id="cv"></canvas>
+
+    <div class="ui" id="u1">
+      <div class="c" id="s1a">
+        <div class="eb reveal">SECTION 1 — THE BURGER</div>
+        <h1 class="h reveal">Burgers,<br>stacked one<br>layer at a time.</h1>
+        <a class="pill btn hit reveal" href="/">ORDER NOW <svg viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h20M15 1l5 5-5 5"/></svg></a>
+      </div>
+      <div class="c" id="s1b">
+        <h2 class="h reveal">Smashed<br>to order.</h2>
+        <p class="p reveal">Fresh beef, real ingredients,<br>thoughtfully layered and<br>smash-seared for maximum<br>flavour in every bite.</p>
+        <a class="pill btn hit" href="/" style="display:none">ORDER NOW <svg viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h20M15 1l5 5-5 5"/></svg></a>
+      </div>
+    </div>
+
+    <div class="ui" id="u2">
+      <div class="c" id="s2t">
+        <div class="eb">SECTION 2 — THE BUILD</div>
+        <h2 class="h">Flavour in every layer.</h2>
+      </div>
+      <div class="lab" data-y=".232" data-x=".612" data-dy="-166" data-dx="154"><b></b>BRIOCHE</div>
+      <div class="lab" data-y=".357" data-x=".595" data-dy="-70" data-dx="146"><b></b>HOUSE SAUCE</div>
+      <div class="lab" data-y=".598" data-x=".617" data-dy="126" data-dx="178"><b></b>DOUBLE SMASH</div>
+      <div class="lab" data-y=".710" data-x=".598" data-dy="218" data-dx="146"><b></b>PICKLES</div>
+      <button class="arr hit" id="al" aria-label="Previous"><svg viewBox="0 0 26 44" fill="none" stroke="currentColor" stroke-width="2"><path d="M24 2L3 22l21 20"/></svg></button>
+      <button class="arr hit" id="ar" aria-label="Next"><svg viewBox="0 0 26 44" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 2l21 20L2 42"/></svg></button>
+    </div>
+
+    <div class="ui" id="u3">
+      <div class="c" id="s3t">
+        <h2 class="h">A burger for<br>every craving.</h2>
+        <p class="sub">The house menu.</p>
+        <a class="pill btn fill hit" href="/">SEE THE MENU <svg viewBox="0 0 22 12" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M0 6h20M15 1l5 5-5 5"/></svg></a>
+      </div>
+      <div class="tag" data-x="0.0993" data-ly="0.479">CLASSIC<b></b></div>
+      <div class="tag" data-x="0.268" data-ly="0.421">BACON<b></b></div>
+      <div class="tag" data-x="0.4174" data-ly="0.495">TRUFFLE<b></b></div>
+      <div class="tag" data-x="0.568" data-ly="0.321">CHICKEN<b></b></div>
+      <div class="tag" data-x="0.72" data-ly="0.509">FIRE<b></b></div>
+      <div class="tag" data-x="0.8917" data-ly="0.396">GARDEN<b></b></div>
+    </div>
+
+    <div class="dash" id="dash"><i class="on"></i><i></i><i></i></div>
+  </div>
+</section>
+
+<button id="chat" aria-label="Chat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M4 5.5h16v10.5H10l-4.5 3.5V16H4z"/></svg></button>
+
+<script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
