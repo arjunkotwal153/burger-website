@@ -4,7 +4,7 @@
   <p><strong>A fire-lit, scroll-driven burger story.</strong><br>
   A responsive landing page built with plain HTML, CSS, and JavaScript.</p>
   <p>
-    <a href="burger-stack.html">Open the page</a> ·
+    <a href="index.html">Open the page</a> ·
     <a href="#getting-started">Getting started</a> ·
     <a href="#credits">Credits</a>
   </p>
@@ -33,7 +33,7 @@ The hero artwork above is an animated SVG with isometric ingredient layers, dime
 
 | File | Purpose |
 | --- | --- |
-| [`burger-stack.html`](burger-stack.html) | The single page entry point and semantic content |
+| [`index.html`](index.html) | The single page entry point and semantic content |
 | [`styles.css`](styles.css) | Typography, responsive layout, and visual styling |
 | [`script.js`](script.js) | Scroll timeline, canvas drawing, and video-frame loading |
 | [`readme-hero.svg`](readme-hero.svg) | Animated, dimensional README banner |
@@ -47,7 +47,7 @@ The hero artwork above is an animated SVG with isometric ingredient layers, dime
    python -m http.server 8000
    ```
 
-3. Open [http://localhost:8000/burger-stack.html](http://localhost:8000/burger-stack.html).
+3. Open [http://localhost:8000/](http://localhost:8000/).
 
 Serving over HTTP matters: browser workers and video decoding require a secure context such as `localhost` or HTTPS. The page uses remote media and the Lenis smooth-scroll library, so an internet connection is needed for the full experience. If Lenis is unavailable, the page uses native scrolling; if video decoding is unavailable, it falls back to the hero still.
 
